@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Name Bouquet Maker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Name Bouquet Maker</h1>
+    <p>Every letter is a flower. Type your name and we'll tie your very own bouquet.</p>
+  </header>
+
+  <main>
+    <section class="card maker">
+      <label for="nameInput">Your name</label>
+      <div class="field">
+        <input id="nameInput" type="text" maxlength="30" placeholder="e.g. Ayesha" autocomplete="off">
+        <button id="makeBtn" type="button">Make my bouquet</button>
+      </div>
+      <p id="message" role="alert"></p>
+    </section>
+
+    <section class="card result" id="resultCard" hidden>
+      <h2 id="title"></h2>
+      <div class="stage">
+        <svg id="bouquet" viewBox="0 0 400 520" role="img" aria-label="Your bouquet"></svg>
+      </div>
+      <div class="actions">
+        <button id="shuffleBtn" type="button" class="secondary">Arrange differently</button>
+      </div>
+      <h3>Your flowers</h3>
+      <ul id="legend" class="legend"></ul>
+    </section>
+
+    <section class="card">
+      <h2>The flower alphabet</h2>
+      <ul id="alphabet" class="legend small"></ul>
+    </section>
+  </main>
+
+  <footer><p>CS 181L | Name Bouquet Maker</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
